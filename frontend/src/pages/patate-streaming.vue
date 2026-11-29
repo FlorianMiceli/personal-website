@@ -112,7 +112,7 @@ async function copySite() {
                 <span class="num">1</span>
                 <div>
                     <h2>Installe Tailscale et rejoins mon réseau</h2>
-                    <p>Tailscale ouvre un passage privé entre ton appareil et mon Mac : sans lui, Patate Streaming ne s’affiche pas. Petite appli, légère, qui ne consomme presque rien.</p>
+                    <p>Tailscale ouvre un passage privé entre ton appareil et mon serveur : sans lui, Patate Streaming ne s’affiche pas. Petite appli, légère, qui ne consomme presque rien.</p>
                     <a :href="g.tailscale.url" target="_blank" rel="noopener" class="btn">Télécharger Tailscale ({{ g.tailscale.store }})</a>
                     <p class="mt-4">Crée ton compte (Google, Apple ou Microsoft, c’est le plus simple), puis ouvre ce lien avec le même compte et accepte l’invitation :</p>
                     <a :href="TAILSCALE_INVITE" target="_blank" rel="noopener" class="btn">Accepter l’invitation</a>
