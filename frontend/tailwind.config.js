@@ -18,6 +18,7 @@ module.exports = {
                 ...green,
                 ...grass,
                 white: '#ffffff',
+                patate: '#f0a04b',
   			background: 'hsl(var(--background) / <alpha-value>)',
   			foreground: 'hsl(var(--foreground) / <alpha-value>)',
   			card: {
