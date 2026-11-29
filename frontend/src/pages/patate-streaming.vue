@@ -79,7 +79,7 @@ async function copySite() {
             <img :src="logo" alt="" class="h-16 w-16 shrink-0 rounded-full bg-[#fff8ee] p-1 sm:h-20 sm:w-20" />
             <div>
                 <h1 class="text-3xl font-bold text-white sm:text-4xl">Patate Streaming</h1>
-                <p class="mt-1 text-zinc-400">Absolument tous les films et séries, partout.</p>
+                <p class="mt-1 text-zinc-400">Absolument tous les films et séries, partout. Pour tous mes copains ❤️</p>
             </div>
         </header>
 
